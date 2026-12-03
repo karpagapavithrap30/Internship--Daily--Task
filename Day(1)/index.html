@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieVerse - Search Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Movie<span>Verse</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Discover Your Next <span>Favourite Movie</span></h1>
+            <p>Search thousands of movies and explore your favourite cinema world.</p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search movies..."
+                >
+                <button onclick="searchMovies()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="movies" id="movies">
+        <h2>Popular Movies</h2>
+
+        <div class="movie-container" id="movieContainer">
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg">
+                <h3>Oppenheimer</h3>
+                <p>⭐ 8.3 | 2023</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg">
+                <h3>Dune: Part Two</h3>
+                <p>⭐ 8.5 | 2024</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/kQs6keheMwCxJxrzV83VUwFtHkB.jpg">
+                <h3>Interstellar</h3>
+                <p>⭐ 8.7 | 2014</p>
+            </div>
+
+            <div class="movie-card">
+                <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg">
+                <h3>The Dark Knight</h3>
+                <p>⭐ 9.0 | 2008</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About MovieVerse</h2>
+        <p>
+            MovieVerse helps you discover movies, explore ratings
+            and find your next favourite film.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 MovieVerse. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
